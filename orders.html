@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order History - Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🍽️ Foodie Delight</h1>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">🏠 Home</a>
+                <button class="cart-btn" id="cartBtn" disabled>
+                    🛒 Cart <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="page-title">Order History</h2>
+
+            <div id="ordersList" class="orders-list">
+                <!-- Orders will be dynamically inserted here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script>
+        // Display empty state (UI only)
+        document.addEventListener('DOMContentLoaded', function() {
+            const ordersList = document.getElementById('ordersList');
+            ordersList.innerHTML = `
+                <div class="empty-state">
+                    <div class="empty-icon">📋</div>
+                    <h3>No orders yet</h3>
+                    <p>Your order history will appear here</p>
+                    <a href="index.html" class="back-to-menu-btn">Start Ordering</a>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>
+

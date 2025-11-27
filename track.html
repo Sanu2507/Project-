@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Order - Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🍽️ Foodie Delight</h1>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">🏠 Home</a>
+                <a href="orders.html" class="nav-link">📋 Orders</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="page-title">Track Your Order</h2>
+
+            <div id="trackingContent" class="tracking-container">
+                <!-- Order tracking will be dynamically inserted here -->
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Display empty state (UI only)
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('trackingContent').innerHTML = `
+                <div class="empty-state">
+                    <p>No order ID provided</p>
+                    <a href="orders.html">View All Orders</a>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>
+
