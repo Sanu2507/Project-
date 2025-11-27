@@ -17,20 +17,35 @@ Item Details: View item descriptions, ratings, reviews, and prices
 Shopping Cart: Add items to cart with quantity management
 
 Cart Side Panel: Easy-to-use slide-out cart panel
+
 Quantity Control: Increase or decrease item quantities
+
 Remove Items: Remove items from cart
 Cart Persistence: Cart data saved in browser's LocalStorage
+
 🎨 User Interface
+
 Responsive Design: Works seamlessly on desktop, tablet, and mobile devices
-Modern UI: Beautiful, modern interface with smooth animations
+
+Modern UI: Beautiful, modern 
+interface with smooth animations
+
 Toast Notifications: Real-time feedback for user actions
+
 Hero Section: Eye-catching landing section with statistics
+
 Service Cards: Highlight key services (Fast Delivery, Secure Payment, etc.)
+
 🚀 Getting Started
+
 Prerequisites
+
 A modern web browser (Chrome, Firefox, Safari, Edge)
+
 No additional dependencies or build tools required
+
 Installation
+
 Clone or download the repository
 
 
@@ -63,17 +78,30 @@ Food ordering web app/
 ├── orders.html         # Order 
 
 history page
-├── order.html          # Checkout/order placement page
+├── order.html          # 
+
+Checkout/order placement page
 ├── track.html          # Order 
+
 tracking page
-├── style.css           # Main stylesheet
-├── script.js           # Main JavaScript functionality & menu data
+├── style.css           # Main 
+
+stylesheet
+├── script.js           # Main 
+
+JavaScript functionality & menu data
 └── README.md           # This file
+
 🎯 Key Functionality
+
 Menu Management
+
 Dynamic menu rendering from JavaScript data
+
 Category-based filtering
+
 Search functionality by name or description
+
 Item details with ratings and reviews
 Cart Management
 Add items to cart
@@ -88,6 +116,7 @@ Cart panel open/close
 Toast notifications for user feedback
 Responsive navigation
 🛠️ Technologies Used
+
 HTML5: Semantic markup
 CSS3: Modern styling with flexbox and animations
 JavaScript (ES6+): Vanilla JavaScript for all functionality
@@ -118,6 +147,7 @@ Styling
 Modify style.css to customize colors, fonts, and layout. The app uses CSS variables for easy theming.
 
 📝 Usage Guide
+
 Adding Items to Cart
 Browse the menu on the home page
 Click "Add to Cart" button on any item
@@ -133,13 +163,17 @@ Click the cart icon in the header to open the cart panel
 View all items in your cart
 Update quantities or remove items
 Click "Proceed to Checkout" to go to the order page
+
 📝 Notes
+
 All data is stored in browser's LocalStorage
 Fully client-side application - no backend server required
 Images are loaded from Unsplash (external dependency)
 The app works offline for viewing previously loaded content
 Cart data persists across page refreshes
+
 🔮 Future Enhancements
+
 Potential features for future development:
 
 Order placement functionality
@@ -153,7 +187,9 @@ Restaurant admin panel
 Reviews and ratings system
 Multiple restaurant support
 Delivery address management
+
 📄 License
+
 This project is open source and available for personal and commercial use.
 
 👨‍💻 Author
@@ -164,8 +200,11 @@ Enjoy your food ordering experience! 🍕🍔🥤🍰
 About
 No description, website, or topics provided.
 Resources
+
  Readme
+ 
  Activity
+ 
 Stars
  0 stars
 Watchers
