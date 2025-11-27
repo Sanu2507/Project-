@@ -2,13 +2,20 @@ Foodie Delight - Food Ordering Web App
 A modern, responsive food ordering web application built with vanilla HTML, CSS, and JavaScript. Browse through delicious menu items, add them to your cart, and manage your orders.
 
 ✨ Features
+
 🛍️ Shopping Experience
+
 Menu Browsing: Browse through a wide variety of food items organized by categories (Pizza, Burgers, Drinks, Desserts)
+
 Search Functionality: Quickly search for menu items by name or description
 Category Filters: Filter menu items by food category (All, Pizza, Burgers, Drinks, Desserts)
+
 Item Details: View item descriptions, ratings, reviews, and prices
+
 🛒 Cart Management
+
 Shopping Cart: Add items to cart with quantity management
+
 Cart Side Panel: Easy-to-use slide-out cart panel
 Quantity Control: Increase or decrease item quantities
 Remove Items: Remove items from cart
@@ -26,11 +33,14 @@ No additional dependencies or build tools required
 Installation
 Clone or download the repository
 
+
 git clone <repository-url>
 cd "Food ordering web app"
 Open the application
 
+
 Simply open index.html in your web browser
+
 Or use a local server for better experience:
 # Using Python
 python -m http.server 8000
@@ -40,13 +50,22 @@ npx http-server
 
 # Using PHP
 php -S localhost:8000
-Then navigate to http://localhost:8000 in your browser
+Then navigate to 
+
+http://localhost:8000 in your browser
+
 📁 Project Structure
+
 Food ordering web app/
-├── index.html          # Main menu page
-├── orders.html         # Order history page
+
+├── index.html  # Main menu page
+
+├── orders.html         # Order 
+
+history page
 ├── order.html          # Checkout/order placement page
-├── track.html          # Order tracking page
+├── track.html          # Order 
+tracking page
 ├── style.css           # Main stylesheet
 ├── script.js           # Main JavaScript functionality & menu data
 └── README.md           # This file
@@ -177,18 +196,34 @@ SLSA Generic generator logo
 SLSA Generic generator
 Generate SLSA3 provenance for your existing release workflows
 Deno logo
+
 Deno
+
 Test your Deno project
+
 More workflows
+
 Footer
+
 © 2025 GitHub, Inc.
+
 Footer navigation
+
 Terms
+
 Privacy
+
 Security
+
 Status
+
 Community
+
 Docs
+
 Contact
+
 Manage cookies
+
 Do not share my personal information
+
